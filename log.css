@@ -1,0 +1,177 @@
+/* Ukrainian-inspired styling: blue + yellow palette */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(
+      to bottom,
+      #0057b7 0%,
+      #0057b7 50%,
+      #ffd700 50%,
+      #ffd700 100%
+    );
+  overflow: hidden;
+  position: relative;
+}
+
+/* Decorative glowing circles */
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+  z-index: 0;
+}
+
+body::before {
+  width: 300px;
+  height: 300px;
+  background: #ffffff;
+  top: -80px;
+  left: -80px;
+}
+
+body::after {
+  width: 250px;
+  height: 250px;
+  background: #0057b7;
+  bottom: -60px;
+  right: -60px;
+}
+
+h1 {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 30px;
+  color: white;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Glass card effect */
+.row {
+  position: relative;
+  z-index: 1;
+  width: 380px;
+  padding: 35px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.25),
+    inset 0 0 12px rgba(255, 255, 255, 0.2);
+}
+
+.row div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+input {
+  padding: 14px 16px;
+  border: none;
+  outline: none;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #222;
+  font-size: 1rem;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+input:focus {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 0 3px rgba(255, 215, 0, 0.45),
+    0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+input::placeholder {
+  color: #777;
+}
+
+#logBt,
+#Register {
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 700;
+}
+
+/* Main login button */
+#logBt {
+  position: relative;
+  z-index: 1;
+  margin-top: 22px;
+  padding: 14px 36px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0057b7, #003f88);
+  color: white;
+  font-size: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 87, 183, 0.4);
+}
+
+#logBt:hover {
+  transform: translateY(-3px) scale(1.03);
+  background: linear-gradient(135deg, #006ee6, #0047a3);
+}
+
+/* Register section */
+p {
+  position: relative;
+  z-index: 1;
+  margin-top: 18px;
+  color: rgb(200, 42, 42);
+  font-size: 0.95rem;
+}
+
+#Register {
+  margin-left: 8px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  background: #ffd700;
+  color: #222;
+  box-shadow: 0 6px 16px rgba(255, 215, 0, 0.4);
+}
+
+#Register:hover {
+  transform: translateY(-2px);
+  background: #ffea4d;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .row {
+    width: 90%;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+}

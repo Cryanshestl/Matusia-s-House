@@ -1,0 +1,75 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+background: #f5f5f5;
+padding: 20px 30px;
+}
+
+nav {
+    background: red;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+h2 {
+    margin: 20px;
+}
+
+.logo-area {
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+.logo-area img {
+width: 80px;
+height: 80px;
+}
+
+.logo-area h1 {
+margin: 0;
+font-size: 3rem;
+font-family: Georgia, serif;
+color: #222;
+}
+
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card p {
+    color: #070707;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
